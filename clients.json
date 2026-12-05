@@ -1,37 +1,317 @@
 [
-  {"company": "Duckbox Dumpsters", "contact": "Mark", "email": "mark@duckboxdumpsters.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Georgetown Cleaning Co.", "contact": "Taylor", "email": "Taylor@cleaninggeorgetown.com", "category": "cleaning", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Just Call Sarah Cleaning", "contact": "Sarah", "email": "slucap415@gmail.com", "category": "cleaning", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Maribel's Home Cleaning", "contact": "Maribel", "email": "maribel@maribelhomecleaning.com", "category": "cleaning", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Greenhaulics", "contact": "Kerry", "email": "kerry@greenhaulics.com", "category": "cleaning", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "K9 Junk Removal & Hauling", "contact": "team", "email": "k9haulingservices@gmail.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Texas Dumpstars", "contact": "team", "email": "texasdumpstars@gmail.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "BigTex Junk Removal", "contact": "team", "email": "BigTexJunkRemoval.co@gmail.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Austin Junk Removal Pros", "contact": "team", "email": "info@austinjunkremovalpros.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Austin Central P.W. & Junk Removal", "contact": "team", "email": "austincentralpwc@gmail.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "JunkGuys Austin Junk Removal", "contact": "team", "email": "junkguysaustin@gmail.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "IREP Junk Removal", "contact": "team", "email": "info@irepjunkremoval.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Modern Waste Disposal", "contact": "team", "email": "service@modernwastedisposal.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "A-Tex Dumpsters", "contact": "team", "email": "info@atexdumpsters.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Austex Dumpsters LLC", "contact": "team", "email": "service@austexdumpsters.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Rose Roll Off Dumpster Rental", "contact": "team", "email": "admin@roserolloff.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Colony Home Services", "contact": "team", "email": "dumpsters@colonyhomeservices.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Cleaning Services Round Rock", "contact": "team", "email": "roundrockhousecleaning@gmail.com", "category": "cleaning", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Spur Capital Cleaning Solutions", "contact": "team", "email": "spurcapitalcleaningsolutions@gmail.com", "category": "cleaning", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "ATX Cleans", "contact": "team", "email": "office@ATXcleans.com", "category": "cleaning", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "MilliCare by JPM", "contact": "team", "email": "pmay@jpm-enterprises.com", "category": "cleaning", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Texas Best Cleaners", "contact": "team", "email": "info@TexasBestCleaners.com", "category": "cleaning", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Dash Away Junk Hauling", "contact": "team", "email": "info@DashAwayHauling.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Grime Time Dumpster Rentals", "contact": "team", "email": "info@grimetime.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "BinDumped, LLC", "contact": "team", "email": "book@bindumped.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Dumpster Dogs", "contact": "team", "email": "info@ddwaste.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Austin Dumpsters", "contact": "team", "email": "austindumpstersllc@gmail.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Mr. Roll Off Dumpster Rental", "contact": "team", "email": "mrrolloffdumpsterrental@gmail.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "DumpsterCo", "contact": "team", "email": "dumpsterscoleads@gmail.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "All Pro Dumpster Rentals", "contact": "team", "email": "allprodumpsterrentals@gmail.com", "category": "dumpster", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "JK Commercial Cleaning, LLC", "contact": "team", "email": "jkcleaningserv@gmail.com", "category": "cleaning", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Guevara Painting & Cleaning Services", "contact": "team", "email": "info@guevarapaintingandcleaning.com", "category": "cleaning", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Suji Cleaning Services", "contact": "team", "email": "cirysj@gmail.com", "category": "cleaning", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Patriot Power Washing Texas", "contact": "team", "email": "patriotpowerwashctx@gmail.com", "category": "cleaning", "status": "active", "step": 0, "last_sent": ""},
-  {"company": "Apartment Cleaning Austin", "contact": "team", "email": "apartmentcleaningaustin@gmail.com", "category": "cleaning", "status": "active", "step": 0, "last_sent": ""}
+  {
+    "company": "Duckbox Dumpsters",
+    "contact": "Mark",
+    "email": "mark@duckboxdumpsters.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 1,
+    "last_sent": "2026-12-05"
+  },
+  {
+    "company": "Georgetown Cleaning Co.",
+    "contact": "Taylor",
+    "email": "Taylor@cleaninggeorgetown.com",
+    "category": "cleaning",
+    "status": "active",
+    "step": 1,
+    "last_sent": "2026-12-05"
+  },
+  {
+    "company": "Just Call Sarah Cleaning",
+    "contact": "Sarah",
+    "email": "slucap415@gmail.com",
+    "category": "cleaning",
+    "status": "active",
+    "step": 1,
+    "last_sent": "2026-12-05"
+  },
+  {
+    "company": "Maribel's Home Cleaning",
+    "contact": "Maribel",
+    "email": "maribel@maribelhomecleaning.com",
+    "category": "cleaning",
+    "status": "active",
+    "step": 1,
+    "last_sent": "2026-12-05"
+  },
+  {
+    "company": "Greenhaulics",
+    "contact": "Kerry",
+    "email": "kerry@greenhaulics.com",
+    "category": "cleaning",
+    "status": "active",
+    "step": 1,
+    "last_sent": "2026-12-05"
+  },
+  {
+    "company": "K9 Junk Removal & Hauling",
+    "contact": "team",
+    "email": "k9haulingservices@gmail.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 1,
+    "last_sent": "2026-12-05"
+  },
+  {
+    "company": "Texas Dumpstars",
+    "contact": "team",
+    "email": "texasdumpstars@gmail.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "BigTex Junk Removal",
+    "contact": "team",
+    "email": "BigTexJunkRemoval.co@gmail.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "Austin Junk Removal Pros",
+    "contact": "team",
+    "email": "info@austinjunkremovalpros.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "Austin Central P.W. & Junk Removal",
+    "contact": "team",
+    "email": "austincentralpwc@gmail.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "JunkGuys Austin Junk Removal",
+    "contact": "team",
+    "email": "junkguysaustin@gmail.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "IREP Junk Removal",
+    "contact": "team",
+    "email": "info@irepjunkremoval.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "Modern Waste Disposal",
+    "contact": "team",
+    "email": "service@modernwastedisposal.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "A-Tex Dumpsters",
+    "contact": "team",
+    "email": "info@atexdumpsters.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "Austex Dumpsters LLC",
+    "contact": "team",
+    "email": "service@austexdumpsters.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "Rose Roll Off Dumpster Rental",
+    "contact": "team",
+    "email": "admin@roserolloff.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "Colony Home Services",
+    "contact": "team",
+    "email": "dumpsters@colonyhomeservices.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "Cleaning Services Round Rock",
+    "contact": "team",
+    "email": "roundrockhousecleaning@gmail.com",
+    "category": "cleaning",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "Spur Capital Cleaning Solutions",
+    "contact": "team",
+    "email": "spurcapitalcleaningsolutions@gmail.com",
+    "category": "cleaning",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "ATX Cleans",
+    "contact": "team",
+    "email": "office@ATXcleans.com",
+    "category": "cleaning",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "MilliCare by JPM",
+    "contact": "team",
+    "email": "pmay@jpm-enterprises.com",
+    "category": "cleaning",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "Texas Best Cleaners",
+    "contact": "team",
+    "email": "info@TexasBestCleaners.com",
+    "category": "cleaning",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "Dash Away Junk Hauling",
+    "contact": "team",
+    "email": "info@DashAwayHauling.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "Grime Time Dumpster Rentals",
+    "contact": "team",
+    "email": "info@grimetime.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "BinDumped, LLC",
+    "contact": "team",
+    "email": "book@bindumped.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "Dumpster Dogs",
+    "contact": "team",
+    "email": "info@ddwaste.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "Austin Dumpsters",
+    "contact": "team",
+    "email": "austindumpstersllc@gmail.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "Mr. Roll Off Dumpster Rental",
+    "contact": "team",
+    "email": "mrrolloffdumpsterrental@gmail.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "DumpsterCo",
+    "contact": "team",
+    "email": "dumpsterscoleads@gmail.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "All Pro Dumpster Rentals",
+    "contact": "team",
+    "email": "allprodumpsterrentals@gmail.com",
+    "category": "dumpster",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "JK Commercial Cleaning, LLC",
+    "contact": "team",
+    "email": "jkcleaningserv@gmail.com",
+    "category": "cleaning",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "Guevara Painting & Cleaning Services",
+    "contact": "team",
+    "email": "info@guevarapaintingandcleaning.com",
+    "category": "cleaning",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "Suji Cleaning Services",
+    "contact": "team",
+    "email": "cirysj@gmail.com",
+    "category": "cleaning",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "Patriot Power Washing Texas",
+    "contact": "team",
+    "email": "patriotpowerwashctx@gmail.com",
+    "category": "cleaning",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  },
+  {
+    "company": "Apartment Cleaning Austin",
+    "contact": "team",
+    "email": "apartmentcleaningaustin@gmail.com",
+    "category": "cleaning",
+    "status": "active",
+    "step": 0,
+    "last_sent": ""
+  }
 ]
